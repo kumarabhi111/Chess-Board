@@ -1,0 +1,24 @@
+*{
+    background-color: #f5d6d6;
+}
+.row_1{
+    /* border: 05px solid #000; */
+    height: 80px;
+    width: 80px;
+    background-color: white;
+    float: left;
+}
+.row_2{
+    /* border: 05px solid #000; */
+    width: 80px;
+    height: 80px;
+    background-color: black;
+    float: left;
+}
+.chess_board{
+    width: 640px;
+    height: 640px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
